@@ -1,0 +1,29 @@
+Student Performance Portfolio Project Summary
+
+Project Overview
+This portfolio project analyzes how lifestyle and academic factors influence student CGPA. The cleaned dataset contains 1000 student records and 13 standardized columns.
+
+Data Cleaning Summary
+- Duplicate rows removed: 0
+- Missing values handled: none found
+- Column names standardized to lowercase with underscores
+- Text formatting cleaned by trimming spaces in categorical fields
+
+Key Correlations with CGPA
+- Internal Marks: 0.868
+- Sleep Hours: 0.620
+- Study Hours per Day: 0.507
+- Attendance Percentage: 0.422
+- Stress Level: -0.170
+
+Key Findings
+Internal marks are the strongest factor associated with CGPA. Sleep hours and study hours also show meaningful positive relationships with academic performance. Attendance has a moderate positive link with CGPA. Stress shows a negative relationship, meaning higher stress is associated with slightly lower CGPA.
+
+Business and Portfolio Insights
+This project demonstrates end-to-end analytics workflow including cleaning, EDA, dashboard creation, chart design, and reporting. It is suitable for a beginner data analyst portfolio because it shows Excel reporting, visualization, KPI design, and practical interpretation.
+
+Recommendations
+Students should maintain regular sleep, improve study consistency, and attend classes regularly. Institutions can use internal marks and attendance as early indicators to support students at risk.
+
+Conclusion
+The project shows that academic performance is influenced by both academic habits and lifestyle balance. A clean dashboard and well-structured report make the project suitable for GitHub, LinkedIn, and internship applications.
